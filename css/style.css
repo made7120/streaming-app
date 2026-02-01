@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #fff;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #000;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.search-bar {
+    background-color: #222;
+    border: none;
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    width: 300px;
+}
+
+.hero-banner {
+    background-color: #000;
+    padding: 20px;
+}
+
+.slider {
+    display: flex;
+    overflow-x: scroll;
+}
+
+.slide {
+    margin-right: 20px;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.content-card {
+    background-color: #222;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.content-card img {
+    width: 100%;
+    height: 200px;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #000;
+}
+
+footer p {
+    color: #aaa;
+}
